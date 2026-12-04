@@ -1,0 +1,10 @@
+flowchart TB
+    FGT["FGT-20252175 · FortiGate VM64-KVM\nport2 · 203.0.113.22/30"]
+    R1["R1-20252175 · Cisco 7200\nGi1/0 · 203.0.113.21/30\nGi2/0 · 10.21.75.1/24"]
+    SW1["SW1-20252175 · Cisco IOSvL2\nVLAN 1 · 10.21.75.2/24"]
+    ZBX["Servidor Docker\n10.21.75.10/24\nZabbix · Syslog · Chrony"]
+    PC["PC1 · VPCS\n10.21.75.20/24"]
+    FGT <-->|"203.0.113.20/30"| R1
+    R1 <-->|"LAN 10.21.75.0/24"| SW1
+    SW1 <-->|"Gi0/1 ↔ eth0"| ZBX
+    SW1 <-->|"Gi0/2 ↔ Ethernet"| PC
