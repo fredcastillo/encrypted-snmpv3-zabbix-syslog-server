@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center">``
 
 # Secure Network Monitoring & Centralized Logging with Zabbix
 
@@ -13,6 +13,14 @@
 **Asignatura:** Seguridad de Redes · **Entorno:** GNS3
 
 </div>
+
+## VIDEO DEMOSTRATIVO
+
+<p align="center">
+  <a href="https://youtu.be/QBomg99U4ZU">
+    <img src="https://img.youtube.com/vi/QBomg99U4ZU/maxresdefault.jpg" alt="Ver video" width="960">
+  </a>
+</p>
 
 ## Descripción general
 
@@ -264,8 +272,11 @@ Secure-Network-Monitoring-Centralized-Logging-with-Zabbix/
 - El documento FortiGate registra los valores observados y no debe interpretarse como un backup nativo.
 - La key exacta y expresión final del trigger de Gi0/2 no quedaron registradas en el material de trabajo y no se reconstruyen aquí.
 
-## Autor
+## 👨‍💻 Autor
 
-**Fred Sneyder Castillo Apolinar**  
-Tecnólogo en Seguridad Informática  
-[GitHub](https://github.com/fredcastillo) · [LinkedIn](https://www.linkedin.com/in/fredcastillo11/)
+**Fred Castillo**  
+*Tecnólogo en Seguridad Informática*  
+*Red Team | Seguridad Ofensiva*
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Fred%20Castillo-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/fredcastillo11/) [![GitHub](https://img.shields.io/badge/GitHub-fredcastillo-100000?style=for-the-badge&logo=github)](https://github.com/fredcastillo)
+[![Docker Hub](https://img.shields.io/badge/Docker_Hub-fredcastillo-2496ED?style=for-the-badge&logo=docker&logoColor=white)](https://hub.docker.com/u/fredcastillo)
