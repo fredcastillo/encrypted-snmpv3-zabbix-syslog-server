@@ -1,3 +1,7 @@
+<div align="center">
+
+<img src="assets/banner.svg" alt="Zabbix-syslog-NTP" width="100%">
+
 <div align="center">``
 
 # Secure Network Monitoring & Centralized Logging with Zabbix
