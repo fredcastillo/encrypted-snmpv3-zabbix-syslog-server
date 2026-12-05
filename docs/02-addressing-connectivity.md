@@ -23,5 +23,3 @@ Pool observado en R1: `LAN-75`, red `10.21.75.0/24`, gateway `10.21.75.1`, DNS `
 - Servidor → `203.0.113.22`: respuestas satisfactorias, confirmando el retorno a través del FortiGate.
 - VPCS → R1, SW1 y servidor: pings satisfactorios.
 - R1 → FortiGate: ping satisfactorio.
-
-Las capturas finales deben mostrar el estado actual de los enlaces, no reutilizar salidas antiguas.
