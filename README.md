@@ -1,4 +1,3 @@
-<div align="center">
 
 <img src="assets/banner.svg" alt="Zabbix-syslog-NTP" width="100%">
 
