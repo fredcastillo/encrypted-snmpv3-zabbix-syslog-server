@@ -25,7 +25,3 @@ La captura Wireshark mostró SNMPv3 con autenticación y privacidad y `encrypted
 ## FortiGate
 
 FortiGate utiliza el usuario `zabbix`, nivel `auth-priv`, SHA-1 y AES. Su host autorizado de consultas fue configurado en la GUI como `10.21.75.10`. Verificar la pantalla de configuración para distinguir los hosts autorizados para queries de los hosts de notificación/traps.
-
-## Gestión de secretos
-
-Las credenciales SNMP se omiten de los archivos de configuración y de los comandos de ejemplo. Los marcadores `<SNMP_AUTH_PASSWORD>` y `<SNMP_PRIV_PASSWORD>` deben sustituirse únicamente en las consolas locales.
