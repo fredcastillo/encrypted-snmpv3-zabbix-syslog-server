@@ -20,4 +20,4 @@ Secuencia: `shutdown` en Gi0/2 → esperar sondeo → verificar Problems; luego 
 
 ## Informes y paneles
 
-Los resultados se observan en Latest data, gráficos, dashboards y Problems/Events. No se implementó un generador de informes PDF ni un sistema de envío por correo. Eso requeriría configuración adicional.
+Los resultados se observan en Latest data, gráficos, dashboards y Problems/Events.
